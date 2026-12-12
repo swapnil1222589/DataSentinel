@@ -3,7 +3,7 @@
 # ⛨ DataSentinel  
 
 
-## Production-Quality Open-Source Data Quality & Observability Platform
+## Production-Quality Open-Source Data Quality & Observability Platforms
 
 **"Know your data before your model does."**  
 
