@@ -43,7 +43,7 @@ Before passing datasets into analytics dashboards, predictive ML models, or ETL 
 ### 2. Clone and Setup Environment
 
 ```bash
-# Clone the repository
+# Clone the repositorys
 git clone https://github.com/DataSentinel-ai/datasentinel.git
 cd datasentinel
 
