@@ -6,7 +6,7 @@ Main entry point for the Streamlit application.
 import os
 import sys
 
-# Ensure package root is in python path
+# Ensure package root is in python paths
 current_dir = os.path.dirname(os.path.abspath(__file__))
 parent_dir = os.path.dirname(current_dir)
 if parent_dir not in sys.path:
