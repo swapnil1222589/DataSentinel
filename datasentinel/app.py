@@ -1,7 +1,7 @@
 """DataSentinel - Modern Open-Source Data Quality & Observability Platform.
 
 Main entry point for the Streamlit application.
-"""
+""" 
 
 import os
 import sys
