@@ -11,7 +11,7 @@ from datasentinel.core.config import CONFIG
 def calculate_psi(
     ref_series: pd.Series,
     curr_series: pd.Series,
-    num_bins: int = 10,
+    num_bins: int = 10, 
 ) -> float:
     """Calculate Population Stability Index (PSI) between two series.
 
