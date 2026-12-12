@@ -20,7 +20,7 @@ from datasentinel.components.metric_cards import inject_custom_styles
 from datasentinel.components.sidebar import render_sidebar
 from datasentinel.core.state import initialize_session_state
 from datasentinel.pages.column_profiler import render_column_profiler_page
-from datasentinel.pages.drift import render_drift_page
+from datasentinel.pages.drift import render_drift_page 
 from datasentinel.pages.explorer import render_explorer_page
 from datasentinel.pages.overview import render_overview_page
 from datasentinel.pages.quality_analysis import render_quality_analysis_page
