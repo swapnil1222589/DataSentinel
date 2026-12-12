@@ -19,7 +19,7 @@ def calculate_psi(
     0.1 <= PSI < 0.2: Moderate distribution shift.
     PSI >= 0.2: Significant distribution shift (drift).
     """
-    ref_clean = ref_series.dropna()
+    ref_clean = ref_series.dropna() 
     curr_clean = curr_series.dropna()
 
     if len(ref_clean) == 0 or len(curr_clean) == 0:
