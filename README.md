@@ -37,7 +37,7 @@ Before passing datasets into analytics dashboards, predictive ML models, or ETL 
 ## 🚀 Quick Start
  
 ### 1. Prerequisites 
-- Python 3.10 or newer
+- Python 3.10 or newer 
 - `pip` or virtualenv
 
 ### 2. Clone and Setup Environment
