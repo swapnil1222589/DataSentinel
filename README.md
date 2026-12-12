@@ -24,7 +24,7 @@
 
 Before passing datasets into analytics dashboards, predictive ML models, or ETL pipelines, DataSentinel automatically inspects your tabular data to surface **missingness**, **duplicate records**, **type corruption**, **statistical distribution drift**, **outliers**, and **custom business rule violations**.
 
-### Why DataSentinel?
+### Why DataSentinel? 
 
 - 🔒 **100% Local & Offline:** Operates entirely within your environment. Zero telemetry, zero external AI dependencies, zero API keys required.
 - 📐 **Deterministic Logic:** Rigorous mathematical and statistical checks (Tukey's IQR, Z-scores, 2-sample Kolmogorov-Smirnov test, Population Stability Index).
